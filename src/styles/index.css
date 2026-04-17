@@ -1,0 +1,13 @@
+/* src/styles/index.css */
+/* - box-sizing reset for all elements */
+/* - body: margin 0, base font stack, light background, dark text */
+/* - a: no underline, inherit color */
+
+/* src/styles/App.css */
+/* .header — flex, space-between, align center, padding, blue bg, white text */
+/* .header__brand — larger bold text */
+/* .header__nav — flex with gap between links, semi-bold */
+/* .search-bar — padding to offset it from the header */
+/* .search-bar__input — full width up to ~480px, padding, border, border-radius */
+/* .home — padding */
+/* .home__placeholder — muted color, top margin */
